@@ -1,0 +1,13 @@
+# Virtual environment and Python cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Ignore serialized model binaries (reproducible via python -m src.train && python -m src.evaluate)
+models/*.joblib
